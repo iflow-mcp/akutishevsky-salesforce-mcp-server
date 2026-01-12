@@ -1,5 +1,5 @@
 {
-    "name": "@advanced-communities/salesforce-mcp-server",
+    "name": "@iflow-mcp/akutishevsky-salesforce-mcp-server",
     "version": "1.5.5",
     "description": "MCP server enabling AI assistants to interact with Salesforce orgs through the Salesforce CLI",
     "main": "./src/index.ts",
